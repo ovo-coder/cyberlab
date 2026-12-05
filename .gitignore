@@ -1,0 +1,21 @@
+# Execution logs contain live host state — never commit them.
+# The redacted excerpts in the reports were copied out by hand.
+evidence/logs/*
+!evidence/logs/.gitkeep
+
+# VM artefacts
+*.vmdk
+*.vdi
+*.ova
+*.vmx
+*.vmsd
+*.vmsn
+*.log
+*.pcap
+*.pcapng
+
+# Local scratch
+*.tmp
+~$*
+__pycache__/
+.venv/
